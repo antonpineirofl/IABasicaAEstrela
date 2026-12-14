@@ -14,6 +14,7 @@ Texto normal con **negriña** e *cursiva*.
 
 [Ligazón](https://exemplo.com)
 
+## Sin cambios realizados
 
 ```csharp
 using UnityEngine;
